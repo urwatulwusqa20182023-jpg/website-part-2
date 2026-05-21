@@ -1,0 +1,145 @@
+/* Reset default margins and set font */
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+}
+
+/* Navbar styles */
+
+.navbar {
+
+    background-color: #333;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 10px 15px;
+
+}
+
+.logo {
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+}
+
+.nav-links {
+
+    list-style: none;
+
+    display: flex;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+.nav-links li a {
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 10px 15px;
+
+    display: block;
+
+}
+
+.nav-links li a:hover,
+
+.nav-links li a.active {
+
+    background-color: #555;
+
+}
+
+/* Mobile Menu Button */
+
+.menu-toggle {
+
+    display: none;
+
+    background: none;
+
+    border: none;
+
+    color: white;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+}
+
+/* Slider Styles */
+
+.slider {
+
+    width: 100%;
+
+    max-height: 400px;
+
+    overflow: hidden;
+
+    position: relative;
+
+}
+
+.slide {
+
+    width: 100%;
+
+    display: none;
+
+}
+
+.slide.active {
+
+    display: block;
+
+}
+
+img {
+
+    width: 100%;
+
+    height: auto;
+
+}
+.content{
+    padding: 20px;
+    text-align: center;
+}
+footer{
+background-color: black;
+color: white;
+text-align: center;
+padding: 12px 30px ;
+position: fixed;
+bottom: left;
+left: 0;
+width: 100%;
+font-size: 15px;
+}
+footer.social-links a{
+    color: white;
+    text-decoration: none;
+    margin:0 15px ;
+}
+footer.social-links a:hover{
+    color: white;
+    text-decoration: underline;
+}
